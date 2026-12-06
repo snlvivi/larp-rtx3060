@@ -1,0 +1,22 @@
+Source et licence — larp, build GIMZZY 2.0.0
+=============================================
+
+Ce dossier `build/` contient des binaires (larp.exe, DLL DLSS/FSR/Streamline,
+d3d12SDKLayers.dll, MFGUnlocker.dll, etc.) sous licences libres et propriétaires.
+
+- larp : GPL-3.0-or-later, voir build/LICENSE.txt et build/README.txt.
+- Modifications GIMZZY : GPL-3.0-or-later, voir build/COPYRIGHT-GIMZZY.txt.
+  Attribution « GIMZZY » à conserver (terme additionnel 7(b)).
+- DLL tierces : voir build/THIRD-PARTY-NOTICES.txt (NVIDIA DLSS/Streamline/Reflex,
+  AMD FidelityFX, SDL3, MFGUnlocker).
+
+La GPL exige que la source correspondant aux binaires soit fournie (ou proposée)
+à quiconque reçoit ces binaires. Le zip source `gimzzy-larp-src` n'est PAS dans ce
+dépôt : ce dépôt est une sauvegarde privée, pas une distribution publique.
+
+Avant toute publication publique ou tout partage du dossier build/, ajouter le zip
+source `gimzzy-larp-src` (offert avec le téléchargement du build) et conserver les
+fichiers de licence et de crédits.
+
+Aucun fichier de jeu n'est inclus. Ce projet n'est ni affilié ni approuvé par
+Rockstar Games, Take-Two Interactive, Microsoft, NVIDIA ou AMD.

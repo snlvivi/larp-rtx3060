@@ -2,7 +2,7 @@
 
 > Dépôt **privé**. Profil de réglages pour **GTA VI 1.0.2.1 (scarlett)** via **larp, build GIMZZY 2.0.0** (dérivé de `gamingwithhomie/larp`, GPL-3.0-or-later), sur **NVIDIA RTX 3060 12 Go** sous Windows 10.
 >
-> **Ce dépôt ne contient aucun fichier de jeu, aucun binaire et aucun cache.** Il ne contient que les réglages et les mesures.
+> **Ce dépôt contient le paquet complet (binaires et DLL inclus), mais aucun fichier de jeu et aucun cache.** Le dossier `build/` est une sauvegarde prête à copier ; les réglages et les mesures sont dans `config-pc/` et `docs/`.
 
 ## Machine de test
 
@@ -77,7 +77,7 @@ Les sauvegardes et réglages du titre vivent dans `%APPDATA%\GimzzyLarp\data\<pr
 - **16 fps réels** : le frame generation lisse l'image mais **n'améliore pas la réactivité**. Pour viser mieux, il faudra un build plus rapide, pas un réglage de plus.
 - **Ne pas activer le MFG Unlocker 3×/4×** sur cette carte : coût VRAM et latence pour un gain visuel faible.
 - Build dérivé de VIctory → **risque de retrait (DMCA)** à tout moment : garder le zip d'origine.
-- **GPL-3.0-or-later** : attribution GIMZZY conservée. Ce dépôt ne publie aucun binaire ; la source correspondante (`gimzzy-larp-src`) n'est pas incluse ici.
+- **GPL-3.0-or-later** : attribution GIMZZY conservée. Ce dépôt contient les binaires mais **pas le zip source `gimzzy-larp-src`** ; pour toute redistribution publique, la source correspondante doit être ajoutée (voir `SOURCE-GPL.txt`).
 - Aucune affiliation avec Rockstar, Take-Two, Microsoft, NVIDIA ou AMD.
 
 ## Rollback
