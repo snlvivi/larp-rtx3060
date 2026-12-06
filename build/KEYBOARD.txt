@@ -1,0 +1,27 @@
+MOUSE AND KEYBOARD (keyboard = on in options.ini; change keys in binindings.ini)
+
+Move                 W A S D
+Sprint               Left Shift (while moving)
+Jump                 Space
+Crouch / stealth     Left Ctrl or C
+Cover                Q
+Look behind          middle click
+Aim / lock on        right mouse button
+Fire / melee         left mouse button
+Reload / melee       R
+Grenade              G (d-pad left)
+Weapon wheel         Tab or mouse wheel
+Enter / exit vehicle F
+Interact / horn      E
+Camera view          V
+Phone / radio        arrow keys
+Pause                Esc
+Menus                Enter (ok), Backspace (back)
+
+Not possible here: weapon slots 1-9, Caps Lock ability, Numpad flight keys and H / X in a car:
+the title is driven as a pad, which has no such buttons. A click in menus does nothing
+(MenuMouse = 0 in binindings.ini; set 1 for a click to press A).
+
+F10  settings menu
+F9   performance panel
+Alt+Enter  borderless window

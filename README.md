@@ -59,11 +59,13 @@ Variations observées dans la même session : 20 fps / 50,6 ms / 6 450 draws apr
 
 ## Installation
 
-1. Récupérer le paquet **larp GIMZZY 2.0.0** (`Gimzzy-Larp_3.zip`, canal windows-nvidia) et l'extraire, par exemple dans `D:\Gimzzy-Larp1`.
+Le dossier `build/` de ce dépôt contient le **paquet complet** (binaires, DLL, scripts, licences), sans cache ni données. Il peut être copié tel quel, par exemple dans `D:\Gimzzy-Larp1`.
+
+1. Copier `build/` vers `D:\Gimzzy-Larp1` (ou extraire `Gimzzy-Larp_3.zip`, canal windows-nvidia).
 2. Lancer `configure.cmd` → indiquer le dossier du jeu (celui qui contient `game_scarlett_master.exe`).
-3. Copier `config-pc/options.ini` à la racine du build (remplace celui du paquet).
+3. Vérifier que `options.ini` est celui de `config-pc/options.ini` (c'est déjà celui du dossier `build/`).
 4. Lancer `nvidia-profile.cmd` **en administrateur** (profil `cnf`, voir `config-pc/profil-nvidia.txt`).
-5. Lancer `config-pc/lancer-3060.cmd` (adapter le chemin si le build n'est pas dans `D:\Gimzzy-Larp1`).
+5. Lancer `lancer-3060.cmd` (le chemin interne pointe vers `D:\Gimzzy-Larp1` ; l'adapter si besoin).
 6. **Premier lancement** : laisser la compilation des pipelines aller au bout (~94 000 entrées, ~3,7 Go de cache). Les premières minutes sont lentes, ce n'est pas représentatif.
 7. En jeu : **F10** pour vérifier upscaler/mode/frame generation, **F9** pour le panneau perf (fps, ms, VRAM, heaps).
 
@@ -86,8 +88,11 @@ foxhound v0.8.2 (cache chaud, 83 544 pipelines) : ~20 fps / 50,8 ms / 3 327 draw
 
 | Fichier | Rôle |
 |---|---|
+| `build/` | paquet larp GIMZZY 2.0.0 complet (sans cache ni données) |
 | `config-pc/options.ini` | réglages lus au lancement (plafond, stream budget, RT, préchargement) |
 | `config-pc/settings.ini` | réglages du titre/depuis F10 (upscaler, mode, frame generation) |
 | `config-pc/lancer-3060.cmd` | lancement direct Series S + 1920×1080 |
 | `config-pc/profil-nvidia.txt` | réglage du profil pilote NVIDIA |
 | `docs/mesures-2026-12-06.md` | journal des mesures de la session |
+
+> Le cache de pipelines (`cache/`, ~3,7 Go) et les sauvegardes ne sont **pas** versionnés : ils se reconstruisent au premier lancement.

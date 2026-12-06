@@ -1,13 +1,12 @@
-# Rien du build ni du jeu ne doit être versionné ici : ce dépôt ne contient que les réglages.
-cache/
-data/
-logs/
-bin/
-target/
-builds/
-*.log
-*.zip
-*.exe
-*.dll
-*.rpf
-*.ttpf
+# Le build complet est versionné dans build/, mais jamais son cache ni ses données d'exécution.
+build/cache/
+build/data/
+build/logs/
+build/launch-console.txt
+build/nvidia-profile-backup.txt
+build/bin/RTX40MFG-UI.ini
+
+# Divers
+*.part
+Thumbs.db
+desktop.ini
