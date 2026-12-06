@@ -1,0 +1,13 @@
+# Rien du build ni du jeu ne doit être versionné ici : ce dépôt ne contient que les réglages.
+cache/
+data/
+logs/
+bin/
+target/
+builds/
+*.log
+*.zip
+*.exe
+*.dll
+*.rpf
+*.ttpf

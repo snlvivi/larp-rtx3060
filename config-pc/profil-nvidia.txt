@@ -1,0 +1,14 @@
+Profil pilote NVIDIA appliqué par bin\nvidia-profile.ps1 (ou nvidia-profile.cmd, en administrateur)
+====================================================================================================
+
+Profil          : cnf (créé s'il n'existe pas)
+Réglage         : 0x001abc0f = 0x40000000
+Sauvegarde      : nvidia-profile-backup.txt à la racine du build (ancienne valeur)
+Appliquer       : nvidia-profile.cmd            (demande les droits administrateur)
+Vérifier        : powershell -NoProfile -ExecutionPolicy Bypass -File bin\nvidia-profile.ps1 -Status
+                  code de sortie 0 = appliqué, 1 = non appliqué
+Annuler         : nvidia-profile.cmd -Remove
+
+Le build présente ce réglage comme nécessaire pour éviter les fermetures immédiates
+(0x887A0004 / -1073740791). Il est appliqué au profil qui contient déjà larp.exe, ou au
+profil « cnf » sinon ; une valeur plus grande déjà présente n'est jamais réduite.
