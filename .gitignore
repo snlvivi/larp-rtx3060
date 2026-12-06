@@ -5,6 +5,9 @@ build/logs/
 build/launch-console.txt
 build/nvidia-profile-backup.txt
 build/bin/RTX40MFG-UI.ini
+build/bin/RTX40MFG-UI-layout.ini
+build/bin/RTXMFG-*.log
+build/bin/RTXMFG-*.json
 
 # Divers
 *.part
